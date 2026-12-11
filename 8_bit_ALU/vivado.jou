@@ -1,0 +1,38 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Fri Dec 11 11:08:00 2026
+# Process ID         : 13684
+# Current directory  : F:/New/Verilog_basic_projects/8_bit_ALU
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent11056 F:\New\Verilog_basic_projects\8_bit_ALU\8_bit_ALU.xpr
+# Log file           : F:/New/Verilog_basic_projects/8_bit_ALU/vivado.log
+# Journal file       : F:/New/Verilog_basic_projects/8_bit_ALU\vivado.jou
+# Running On         : LAPTOP-DORBT4MC
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13620H
+# CPU Frequency      : 2918 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 16
+# Host memory        : 16852 MB
+# Swap memory        : 8321 MB
+# Total Virtual      : 25174 MB
+# Available Virtual  : 16393 MB
+#-----------------------------------------------------------
+start_gui
+open_project F:/New/Verilog_basic_projects/8_bit_ALU/8_bit_ALU.xpr
+update_compile_order -fileset sources_1
+file mkdir F:/New/Verilog_basic_projects/8_bit_ALU/8_bit_ALU.srcs/sim_1/new
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open F:/New/Verilog_basic_projects/8_bit_ALU/8_bit_ALU.srcs/sim_1/new/ALU_tb.v w ]
+add_files -fileset sim_1 F:/New/Verilog_basic_projects/8_bit_ALU/8_bit_ALU.srcs/sim_1/new/ALU_tb.v
+update_compile_order -fileset sim_1
+# Disabling source management mode.  This is to allow the top design properties to be set without GUI intervention.
+set_property source_mgmt_mode None [current_project]
+set_property top ALU_tb [get_filesets sim_1]
+set_property top_lib xil_defaultlib [get_filesets sim_1]
+# Re-enabling previously disabled source management mode.
+set_property source_mgmt_mode All [current_project]
+update_compile_order -fileset sim_1
