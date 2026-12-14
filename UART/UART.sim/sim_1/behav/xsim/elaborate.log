@@ -1,16 +1,9 @@
 Vivado Simulator v2026.1
 Copyright 1986-2022 Xilinx, Inc. All Rights Reserved.
 Copyright 2022-2026 Advanced Micro Devices, Inc. All Rights Reserved.
-Running: C:/Users/Harsh/vivado/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot uart_tb_behav xil_defaultlib.uart_tb xil_defaultlib.glbl -log elaborate.log 
+Running: C:/Users/Harsh/vivado/2026.1/Vivado/bin/unwrapped/win64.o/xelab.exe --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot tb_uart_fifo_behav xil_defaultlib.tb_uart_fifo xil_defaultlib.glbl -log elaborate.log 
 INFO: [XSIM 43-3493] Using 2 slave threads.
 Starting static elaboration
 Pass Through NonSizing Optimizer
-Completed static elaboration
-Starting simulation data flow analysis
-Completed simulation data flow analysis
-Time Resolution for simulation is 1ps
-Compiling module xil_defaultlib.uart_tx
-Compiling module xil_defaultlib.uart_rx
-Compiling module xil_defaultlib.uart_tb
-Compiling module xil_defaultlib.glbl
-Built simulation snapshot uart_tb_behav
+ERROR: [VRFC 10-2063] Module <uart_fifo> not found while processing module instance <dut> [E:/New/Verilog_basic_projects/UART/UART.srcs/sim_1/new/tb.v:16]
+ERROR: [XSIM 43-3322] Static elaboration of top level Verilog design unit(s) in library work failed.
