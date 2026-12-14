@@ -6,3 +6,9 @@ project1:
 
 project2:
 8 bit ALU with 3 bit selection inputs. a more basic and lightweight version of first project
+
+project3:
+8 bit implementation of FIFO
+
+project4: 
+UART
