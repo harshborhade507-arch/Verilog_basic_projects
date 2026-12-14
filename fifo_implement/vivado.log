@@ -4,12 +4,12 @@ INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detect
 # SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
 # IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
 # SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
-# Start of session at: Sat Dec 12 17:56:58 2026
-# Process ID         : 14028
-# Current directory  : F:/New/Verilog_basic_projects/fifo_implement
-# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent7180 F:\New\Verilog_basic_projects\fifo_implement\fifo_implement.xpr
-# Log file           : F:/New/Verilog_basic_projects/fifo_implement/vivado.log
-# Journal file       : F:/New/Verilog_basic_projects/fifo_implement\vivado.jou
+# Start of session at: Sun Dec 13 20:08:23 2026
+# Process ID         : 34612
+# Current directory  : E:/New/Verilog_basic_projects/fifo_implement
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent25664 E:\New\Verilog_basic_projects\fifo_implement\fifo_implement.xpr
+# Log file           : E:/New/Verilog_basic_projects/fifo_implement/vivado.log
+# Journal file       : E:/New/Verilog_basic_projects/fifo_implement\vivado.jou
 # Running On         : LAPTOP-DORBT4MC
 # Platform           : Windows 11
 # Operating System   : 26300
@@ -20,17 +20,24 @@ INFO: [Common 17-3922] A valid Vivado Design Suite BASIC license has been detect
 # Host memory        : 16852 MB
 # Swap memory        : 8589 MB
 # Total Virtual      : 25442 MB
-# Available Virtual  : 14806 MB
+# Available Virtual  : 12608 MB
 #-----------------------------------------------------------
 start_gui
-open_project F:/New/Verilog_basic_projects/fifo_implement/fifo_implement.xpr
-INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'F:/New/Verilog_basic_projects/fifo_implement/fifo_implement.gen/sources_1'.
+open_project E:/New/Verilog_basic_projects/fifo_implement/fifo_implement.xpr
+INFO: [Project 1-313] Project file moved from 'F:/New/Verilog_basic_projects/fifo_implement' since last save.
+INFO: [filemgmt 56-3] Default IP Output Path : Could not find the directory 'E:/New/Verilog_basic_projects/fifo_implement/fifo_implement.gen/sources_1'.
 Scanning sources...
 Finished scanning sources
 WARNING: [Project 1-5713] Board part '' set for the project  is not found. BoardPart property will be unset. Please select board from latest repo build 
 INFO: [IP_Flow 19-234] Refreshing IP repositories
 INFO: [IP_Flow 19-1704] No user IP repositories specified
 INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'C:/Users/Harsh/vivado/2026.1/Vivado/data/ip'.
-open_project: Time (s): cpu = 00:00:13 ; elapsed = 00:00:07 . Memory (MB): peak = 1707.891 ; gain = 241.301
+open_project: Time (s): cpu = 00:00:21 ; elapsed = 00:00:15 . Memory (MB): peak = 1727.820 ; gain = 337.945
 update_compile_order -fileset sources_1
+file mkdir E:/New/Verilog_basic_projects/fifo_implement/fifo_implement.srcs/sim_1/new
+set_property SOURCE_SET sources_1 [get_filesets sim_1]
+close [ open E:/New/Verilog_basic_projects/fifo_implement/fifo_implement.srcs/sim_1/new/tb.v w ]
+add_files -fileset sim_1 E:/New/Verilog_basic_projects/fifo_implement/fifo_implement.srcs/sim_1/new/tb.v
+update_compile_order -fileset sim_1
 exit
+INFO: [Common 17-206] Exiting Vivado at Mon Dec 14 09:56:53 2026...

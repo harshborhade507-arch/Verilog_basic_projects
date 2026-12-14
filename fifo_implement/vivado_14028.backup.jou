@@ -1,0 +1,26 @@
+#-----------------------------------------------------------
+# Vivado v2026.1 (64-bit)
+# SW Build 6511674 on Tue Jun 16 11:02:23 MDT 2026
+# IP Build 6504888 on Tue Jun 09 09:05:25 MDT 2026
+# SharedData Build 6501428 on Mon Jun 08 17:34:18 MDT 2026
+# Start of session at: Sat Dec 12 17:56:58 2026
+# Process ID         : 14028
+# Current directory  : F:/New/Verilog_basic_projects/fifo_implement
+# Command line       : vivado.exe -gui_launcher_event rodinguilauncherevent7180 F:\New\Verilog_basic_projects\fifo_implement\fifo_implement.xpr
+# Log file           : F:/New/Verilog_basic_projects/fifo_implement/vivado.log
+# Journal file       : F:/New/Verilog_basic_projects/fifo_implement\vivado.jou
+# Running On         : LAPTOP-DORBT4MC
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13620H
+# CPU Frequency      : 2918 MHz
+# CPU Physical cores : 10
+# CPU Logical cores  : 16
+# Host memory        : 16852 MB
+# Swap memory        : 8589 MB
+# Total Virtual      : 25442 MB
+# Available Virtual  : 14806 MB
+#-----------------------------------------------------------
+start_gui
+open_project F:/New/Verilog_basic_projects/fifo_implement/fifo_implement.xpr
+update_compile_order -fileset sources_1
